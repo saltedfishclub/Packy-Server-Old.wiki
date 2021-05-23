@@ -1,10 +1,4 @@
-# 欢迎使用Packy-Server
+# Welcome
 
-## 目录
-1. 基础
-   - [安装与部署]()
-   - [配置]
-2. 文档
-   - [LoginAPI](a)
-   - 
+欢迎使用Packy-Server。本Wiki主要为想要使用和贡献的人提供帮助。
 
